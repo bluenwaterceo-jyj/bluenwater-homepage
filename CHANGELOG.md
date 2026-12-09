@@ -1,3 +1,9 @@
+# v1.51 — 2026-12-09
+
+- Restore technology and solution hubs, RaDX and BLUESHIELD materials and repaired images.
+- Synchronize Japanese PRESS with Korean and English coverage.
+- Add four original downloadable PDF documents and update registered IP certificate portfolio in three languages.
+
 # v1.48 corrected project references
 
 - 서울드래곤시티를 설비 도입/선정 실적이 아닌 운영 컨설팅 지원 사례로 명확히 수정
